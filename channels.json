@@ -17,7 +17,7 @@
   {
     "nombre": "Canal 5",
     "numero": "5",
-    "url": "https://hls-us2.tvabierta.net/secure-hls/005.m3u8",
+    "url": "https://cdn4.wind.do/streams/telemicro/telemicro_1080.m3u8",
     "esTelemicro": true
   },
   {
@@ -38,7 +38,7 @@
   {
     "nombre": "Canal 9",
     "numero": "9",
-    "url": "https://hls-us2.tvabierta.net/secure-hls/009.m3u8"
+    "url": "https://cdn4.wind.do/streams/colorvision/colorvision_master.m3u8"
   },
   {
     "nombre": "Canal 10",
@@ -135,7 +135,7 @@
   {
     "nombre": "Canal 37",
     "numero": "37",
-    "url": "https://hls-us.tvabierta.net/secure-hls/037.m3u8"
+    "url": "http://187.245.231.226:8000/play/a0ss/index.m3u8"
   },
   {
     "nombre": "Canal 39",
