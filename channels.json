@@ -17,8 +17,7 @@
   {
     "nombre": "Canal 5",
     "numero": "5",
-    "url": "https://hls-us2.tvabierta.net/video/canales/005/005.m3u8",
-    "esTelemicro": true
+    "url": "https://hls-us2.tvabierta.net/video/canales/005/005.m3u8"
   },
   {
     "nombre": "Canal 6",
@@ -58,8 +57,7 @@
   {
     "nombre": "Canal 13",
     "numero": "13",
-    "url": "https://hls.tvabierta.net/hls/013.m3u8",
-    "esTelemicro": true
+    "url": "https://hls.tvabierta.net/hls/013.m3u8"
   },
   {
     "nombre": "Canal 14",
@@ -69,8 +67,7 @@
   {
     "nombre": "Canal 15",
     "numero": "15",
-    "url": "https://hls-us2.tvabierta.net/video/embed-015/015.m3u8",
-    "esTelemicro": true
+    "url": "https://hls-us2.tvabierta.net/video/embed-015/015.m3u8"
   },
   {
     "nombre": "Canal 16",
