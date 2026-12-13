@@ -28,27 +28,27 @@
   {
     "nombre": "Canal 7",
     "numero": "7",
-    "url": "https://alba-do-antena7-antena7.stream.mediatiquestream.com/index.m3u8"
+    "url": "https://hls-us2.tvabierta.net/video/canales/007/007.m3u8"
   },
   {
     "nombre": "Canal 8",
     "numero": "8",
-    "url": "https://us.tvabierta.net/memfs/8c8c6f31-9a29-431e-b3c3-d4675498e53e_output_0.m3u8?session=Yvs3RBJXDCH98kw2WMHivn"
+    "url": "https://hls-us2.tvabierta.net/video/canales/008/008.m3u8"
   },
   {
     "nombre": "Canal 9",
     "numero": "9",
-    "url": "https://cdn4.wind.do/streams/colorvision/colorvision_master.m3u8"
+    "url": "https://hls-us2.tvabierta.net/video/canales/009/009.m3u8"
   },
   {
     "nombre": "Canal 10",
     "numero": "10",
-    "url": "https://hls-us2.tvabierta.net/secure-hls/010.m3u8"
+    "url": "https://hls-us2.tvabierta.net/video/canales/010/010.m3u8"
   },
   {
     "nombre": "Canal 11",
     "numero": "11",
-    "url": "https://cdn4.wind.do/streams/telesistema/telesistema_master.m3u8"
+    "url": "https://hls-us2.tvabierta.net/video/canales/011/011.m3u8"
   },
   {
     "nombre": "Canal 12",
