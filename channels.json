@@ -69,7 +69,7 @@
   {
     "nombre": "Canal 15",
     "numero": "15",
-    "url": "https://ds.tvabierta.net/memfs/505f0d04-159c-4e4f-a834-8137c183573c_output_0.m3u8?session=ZD59NJju7MUYKGXVdZiLW8",
+    "url": "https://hls-us2.tvabierta.net/video/embed-015/015.m3u8",
     "esTelemicro": true
   },
   {
@@ -80,7 +80,7 @@
   {
     "nombre": "Canal 17",
     "numero": "17",
-    "url": "https://cdn.protvradiostream.com/rtvd17/ngrp:rtvd17_all/playlist.m3u8"
+    "url": "https://ss2.tvrdomi.com:1936/xtremochannel/xtremochannel/chunklist_w720201745.m3u8"
   },
   {
     "nombre": "Canal 18",
@@ -95,7 +95,7 @@
   {
     "nombre": "Canal 21",
     "numero": "21",
-    "url": "https://hls.tvabierta.net/hls/021.m3u8"
+    "url": "https://hls-us.tvabierta.net/secure-hls/021.m3u8"
   },
   {
     "nombre": "Canal 23",
@@ -130,7 +130,7 @@
   {
     "nombre": "Canal 36",
     "numero": "36",
-    "url": "https://hls.tvabierta.net/hls/036.m3u8"
+    "url": "https://hls-us.tvabierta.net/secure-hls/036.m3u8"
   },
   {
     "nombre": "Canal 37",
